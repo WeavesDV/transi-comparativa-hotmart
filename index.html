@@ -22,19 +22,59 @@ header span{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#7f
 h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(26px,5vw,38px);
  line-height:1.1;margin:0 0 10px;letter-spacing:-.01em}
 .meta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#0b6e5d;margin:0 0 6px}
-.sub{font-size:15px;color:#3d4a47;margin:0 0 24px;max-width:60ch;line-height:1.5}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}
+.sub{font-size:15px;color:#3d4a47;margin:0 0 24px;max-width:62ch;line-height:1.55}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
 .btn{display:inline-flex;align-items:center;gap:8px;background:#0b6e5d;color:#fff;text-decoration:none;
  font-size:14px;font-weight:500;padding:12px 20px;border-radius:6px}
 .btn.ghost{background:#fff;color:#0b6e5d;border:1px solid #cdeee5}
-.pages a{display:block}
-.hint{font-size:12px;color:#7f8a86;margin:2px 0 0;text-align:center}
-.pages img{display:block;width:100%;height:auto;background:#fff;border:1px solid #e6e3de;
- box-shadow:0 2px 14px rgba(19,28,26,.07);border-radius:4px;margin:0 0 18px}
-footer{margin-top:26px;padding-top:16px;border-top:1px solid #e0ddd8;font-size:11px;color:#7f8a86;
+.lead{font-size:16.5px;line-height:1.6;color:#131c1a;margin:26px 0 6px;max-width:64ch}
+.lead b{font-weight:700}
+h2.sect{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:23px;margin:38px 0 6px}
+.sect-sub{font-size:14px;color:#3d4a47;line-height:1.55;margin:0 0 14px;max-width:64ch}
+.chart{background:#fff;border:1px solid #e6e3de;border-radius:8px;padding:18px 20px 10px;margin:14px 0 10px;
+ box-shadow:0 2px 14px rgba(19,28,26,.05)}
+.chart h3{margin:0 0 4px;font-size:15px;font-weight:700;color:#131c1a}
+.chart p{margin:0 0 10px;font-size:13px;color:#3d4a47;line-height:1.5}
+.chart svg{width:100%;height:auto;display:block}
+.key{font-size:13.5px;line-height:1.55;color:#131c1a;margin:0 0 18px;max-width:64ch}
+.key b{color:#0b6e5d}
+ul.points{list-style:none;margin:0 0 8px;padding:0}
+ul.points li{position:relative;padding:0 0 0 20px;margin:0 0 13px;font-size:14.5px;line-height:1.58;color:#3d4a47;max-width:66ch}
+ul.points li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:#0b6e5d}
+ul.points b{color:#131c1a;font-weight:700}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e6e3de;border-radius:8px;
+ overflow:hidden;font-size:14px;margin:6px 0 8px}
+th{text-align:left;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#7f8a86;
+ background:#fbfaf8;padding:10px 12px;border-bottom:1px solid #e6e3de;font-weight:500}
+td{padding:10px 12px;border-bottom:1px solid #efece8;color:#131c1a}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right}
+tr.hl td{background:#eef7f4;font-weight:700}
+.note{font-size:12px;color:#7f8a86;line-height:1.55;margin:0 0 18px;max-width:68ch}
+.scen{display:grid;grid-template-columns:1fr;gap:12px;margin:6px 0 8px}
+@media(min-width:640px){.scen{grid-template-columns:1fr 1fr 1fr}}
+.scen .card{background:#fff;border:1px solid #e6e3de;border-radius:8px;padding:16px 18px}
+.scen .card h4{margin:0 0 6px;font-size:14.5px;color:#131c1a}
+.scen .card p{margin:0;font-size:13.5px;line-height:1.55;color:#3d4a47}
+.scen .tag{display:inline-block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#0b6e5d;
+ background:#eef7f4;border-radius:4px;padding:3px 8px;margin-bottom:8px;font-weight:700}
+.box{border:1px solid #e6e3de;border-radius:8px;padding:16px 18px;margin:14px 0;background:#fff}
+.box.warn{background:#fdf7ec;border-color:#efe3c8}
+.box h4{margin:0 0 6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#0b6e5d;font-weight:700}
+.box.warn h4{color:#8a6d1f}
+.box p{margin:0;font-size:14px;line-height:1.58;color:#3d4a47}
+.box p b{color:#131c1a}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #e0ddd8;font-size:11px;color:#7f8a86;
  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 footer b{font-weight:500;color:#3d4a47}
-@media print{header,.actions,footer{display:none}.wrap{padding:0}.pages img{border:0;box-shadow:none;margin:0}}
+@media print{
+ header,.actions,footer{display:none}
+ body{background:#fff}
+ .wrap{max-width:none;padding:0}
+ .chart,.box,.scen .card,table{box-shadow:none;break-inside:avoid}
+ h2.sect{break-after:avoid}
+ @page{size:A4;margin:16mm 14mm}
+}
 </style>
 </head>
 <body>
@@ -46,21 +86,172 @@ footer b{font-weight:500;color:#3d4a47}
 
   <p class="meta">Documento para Transi · 9 de diciembre de 2026</p>
   <h1>Hotmart o tu propia plataforma</h1>
-  <p class="sub">Comparación de los dos caminos con los números de tu programa, lo que cada uno resuelve y lo que te pide a cambio. Dos páginas.</p>
+  <p class="sub">Los números de tu programa en cada camino, lo que cada uno resuelve y lo que te pide a cambio. Sin recomendación cerrada: al final tienes tres escenarios y dos datos que necesitamos para afinar.</p>
 
   <div class="actions">
     <a class="btn" href="transi-hotmart-vs-plataforma.pdf" download>Descargar en PDF</a>
     <a class="btn ghost" href="transi-hotmart-vs-plataforma.pdf" target="_blank" rel="noopener">Abrir PDF en otra pestaña</a>
   </div>
 
-  <div class="pages">
-    <a href="pagina-1.png" target="_blank" rel="noopener"><img src="pagina-1.png" alt="Página 1: resumen, tarjetas de coste y ventajas de cada opción" loading="eager"></a>
-    <a href="pagina-2.png" target="_blank" rel="noopener"><img src="pagina-2.png" alt="Página 2: tabla de coste, el punto que decide, recomendación y cierre" loading="lazy"></a>
-    <p class="hint">Toca una página para verla a tamaño completo y hacer zoom.</p>
+  <p class="lead">Si vendes tu programa de <b>1.333&nbsp;€</b> a <b>12 alumnas al año</b>, con Hotmart pagas <b>1.596&nbsp;€</b> en comisiones. Con tu propia plataforma pagas <b>483&nbsp;€</b>, servidor incluido. La diferencia es <b>1.113&nbsp;€ al año</b>. Hotmart cobra más porque ya trae hechos el pago a plazos en otros países, el checkout con confianza, los impuestos en varias regiones y una red de afiliados. Tu plataforma cobra menos porque ese trabajo pasa a tu marca y a un equipo que hay que mantener. Ningún camino es gratis: uno se paga en comisión y el otro en montaje y trabajo continuo. Abajo está el detalle, gráfico a gráfico.</p>
+
+  <h2 class="sect">Cuánto se queda cada opción por cada venta</h2>
+  <p class="sect-sub">Precio de referencia: tu programa a 1.333&nbsp;€ al contado. Hotmart aplica el 9,9&nbsp;% más 1&nbsp;€ por venta aprobada. Tu pasarela propia aplica el 1,5&nbsp;% más 0,25&nbsp;€ con tarjeta española.</p>
+
+  <div class="chart">
+    <h3>Comisión por venta de 1.333&nbsp;€</h3>
+    <p>En euros, por cada alumna que paga.</p>
+    <svg viewBox="0 0 720 206" role="img" aria-label="Hotmart se queda 132,97 euros por venta. La plataforma propia se queda 20,25 euros con tarjeta española y 42,24 euros con tarjeta de fuera del Espacio Económico Europeo.">
+      <text x="0" y="36" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Hotmart</text>
+      <rect x="150" y="20" width="420" height="26" rx="4" fill="#0b6e5d"/>
+      <text x="578" y="38" font-family="'DM Sans',sans-serif" font-size="14" font-weight="700" fill="#131c1a">132,97&nbsp;€</text>
+      <text x="0" y="80" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Tu plataforma</text>
+      <text x="0" y="97" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">tarjeta española</text>
+      <rect x="150" y="74" width="64" height="26" rx="4" fill="#3aa88f"/>
+      <text x="222" y="92" font-family="'DM Sans',sans-serif" font-size="14" font-weight="700" fill="#131c1a">20,25&nbsp;€</text>
+      <text x="0" y="138" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Tu plataforma</text>
+      <text x="0" y="155" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">fuera del EEE</text>
+      <rect x="150" y="132" width="133" height="26" rx="4" fill="#8fd0bf"/>
+      <text x="291" y="150" font-family="'DM Sans',sans-serif" font-size="14" font-weight="700" fill="#131c1a">42,24&nbsp;€</text>
+      <text x="0" y="192" font-family="'DM Sans',sans-serif" font-size="12.5" fill="#7f8a86">Diferencia: 112,72&nbsp;€ por venta (tarjeta española); 90,73&nbsp;€ (fuera del EEE).</text>
+    </svg>
   </div>
+  <p class="key">Por cada alumna con tarjeta española te quedas <b>112,72&nbsp;€ más</b> en tu plataforma. Con tarjeta de fuera del Espacio Económico Europeo la diferencia baja a <b>90,73&nbsp;€</b>, porque la pasarela cobra el 3,15&nbsp;% en ese caso.</p>
+
+  <h2 class="sect">La diferencia crece con el precio</h2>
+  <p class="sect-sub">Los dos sistemas cobran un porcentaje, así que la diferencia en euros sube cuando sube el precio del programa. Con tarjeta española:</p>
+
+  <div class="chart">
+    <h3>Comisión por venta según el precio</h3>
+    <p>Hotmart se queda el 9,9&nbsp;% más 1&nbsp;€. Tu plataforma se queda el 1,5&nbsp;% más 0,25&nbsp;€.</p>
+    <svg viewBox="0 0 720 232" role="img" aria-label="A 1.333 euros Hotmart cobra 133 euros y la plataforma propia 20,25. A 2.000 euros: 199 y 30,25. A 3.000 euros: 298 y 45,25.">
+      <text x="0" y="30" font-family="'DM Sans',sans-serif" font-size="12" fill="#7f8a86">Precio 1.333&nbsp;€</text>
+      <rect x="120" y="14" width="178" height="20" rx="3" fill="#0b6e5d"/>
+      <text x="306" y="29" font-family="'DM Sans',sans-serif" font-size="13" font-weight="700" fill="#131c1a">Hotmart 133&nbsp;€</text>
+      <rect x="120" y="38" width="27" height="20" rx="3" fill="#3aa88f"/>
+      <text x="155" y="53" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Propia 20,25&nbsp;€</text>
+      <text x="0" y="94" font-family="'DM Sans',sans-serif" font-size="12" fill="#7f8a86">Precio 2.000&nbsp;€</text>
+      <rect x="120" y="78" width="267" height="20" rx="3" fill="#0b6e5d"/>
+      <text x="395" y="93" font-family="'DM Sans',sans-serif" font-size="13" font-weight="700" fill="#131c1a">Hotmart 199&nbsp;€</text>
+      <rect x="120" y="102" width="41" height="20" rx="3" fill="#3aa88f"/>
+      <text x="169" y="117" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Propia 30,25&nbsp;€</text>
+      <text x="0" y="158" font-family="'DM Sans',sans-serif" font-size="12" fill="#7f8a86">Precio 3.000&nbsp;€</text>
+      <rect x="120" y="142" width="400" height="20" rx="3" fill="#0b6e5d"/>
+      <text x="528" y="157" font-family="'DM Sans',sans-serif" font-size="13" font-weight="700" fill="#131c1a">Hotmart 298&nbsp;€</text>
+      <rect x="120" y="166" width="61" height="20" rx="3" fill="#3aa88f"/>
+      <text x="189" y="181" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Propia 45,25&nbsp;€</text>
+      <text x="120" y="216" font-family="'DM Sans',sans-serif" font-size="12.5" fill="#7f8a86">La diferencia por venta pasa de 112,72&nbsp;€ a 168,75&nbsp;€ y a 252,75&nbsp;€.</text>
+    </svg>
+  </div>
+  <p class="key">Si algún día subes el precio, la diferencia no se queda en 112&nbsp;€: <b>crece con cada euro que sube el programa</b>.</p>
+
+  <h2 class="sect">Lo mismo, mirado un año entero</h2>
+  <p class="sect-sub">Coste anual de las comisiones (y del servidor, en la plataforma propia) según cuántas alumnas entran cada mes. Todo a 1.333&nbsp;€ por alumna, pagando al contado.</p>
+
+  <div class="chart">
+    <h3>Coste al año según el volumen</h3>
+    <p>Hotmart frente a tu plataforma, servidor de 20&nbsp;€/mes incluido en la segunda columna.</p>
+    <svg viewBox="0 0 720 248" role="img" aria-label="Con 1 alumna al mes: Hotmart 1.596 euros al año, plataforma propia 483. Con 2: 3.192 y 727. Con 4: 6.384 y 1.213. Con 8: 12.768 y 2.187.">
+      <text x="0" y="30" font-family="'DM Sans',sans-serif" font-size="12" fill="#7f8a86">1 alumna/mes</text>
+      <rect x="110" y="14" width="48" height="20" rx="3" fill="#0b6e5d"/>
+      <text x="166" y="29" font-family="'DM Sans',sans-serif" font-size="13" font-weight="700" fill="#131c1a">Hotmart 1.596&nbsp;€/año</text>
+      <rect x="110" y="38" width="15" height="20" rx="3" fill="#3aa88f"/>
+      <text x="133" y="53" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Propia 483&nbsp;€/año</text>
+      <text x="0" y="94" font-family="'DM Sans',sans-serif" font-size="12" fill="#7f8a86">2 alumnas/mes</text>
+      <rect x="110" y="78" width="95" height="20" rx="3" fill="#0b6e5d"/>
+      <text x="213" y="93" font-family="'DM Sans',sans-serif" font-size="13" font-weight="700" fill="#131c1a">Hotmart 3.192&nbsp;€/año</text>
+      <rect x="110" y="102" width="22" height="20" rx="3" fill="#3aa88f"/>
+      <text x="140" y="117" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Propia 727&nbsp;€/año</text>
+      <text x="0" y="158" font-family="'DM Sans',sans-serif" font-size="12" fill="#7f8a86">4 alumnas/mes</text>
+      <rect x="110" y="142" width="190" height="20" rx="3" fill="#0b6e5d"/>
+      <text x="308" y="157" font-family="'DM Sans',sans-serif" font-size="13" font-weight="700" fill="#131c1a">Hotmart 6.384&nbsp;€/año</text>
+      <rect x="110" y="166" width="36" height="20" rx="3" fill="#3aa88f"/>
+      <text x="154" y="181" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Propia 1.213&nbsp;€/año</text>
+      <text x="0" y="222" font-family="'DM Sans',sans-serif" font-size="12" fill="#7f8a86">8 alumnas/mes</text>
+      <rect x="110" y="206" width="380" height="20" rx="3" fill="#0b6e5d"/>
+      <text x="498" y="221" font-family="'DM Sans',sans-serif" font-size="13" font-weight="700" fill="#131c1a">Hotmart 12.768&nbsp;€/año</text>
+      <rect x="110" y="230" width="65" height="20" rx="3" fill="#3aa88f"/>
+      <text x="183" y="245" font-family="'DM Sans',sans-serif" font-size="13" fill="#131c1a">Propia 2.187&nbsp;€/año</text>
+    </svg>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>Alumnas al mes</th><th class="r">Con Hotmart</th><th class="r">Con tu plataforma</th><th class="r">Diferencia al mes</th><th class="r">Diferencia al año</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td class="r">133&nbsp;€</td><td class="r">40&nbsp;€</td><td class="r">93&nbsp;€</td><td class="r">1.113&nbsp;€</td></tr>
+      <tr><td>2</td><td class="r">266&nbsp;€</td><td class="r">60&nbsp;€</td><td class="r">205&nbsp;€</td><td class="r">2.465&nbsp;€</td></tr>
+      <tr><td>4</td><td class="r">532&nbsp;€</td><td class="r">101&nbsp;€</td><td class="r">431&nbsp;€</td><td class="r">5.171&nbsp;€</td></tr>
+      <tr class="hl"><td>8</td><td class="r">1.064&nbsp;€</td><td class="r">182&nbsp;€</td><td class="r">882&nbsp;€</td><td class="r">10.581&nbsp;€</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Precio de referencia: 1.333&nbsp;€ al contado. En cuatro pagos (1.555&nbsp;€) la proporción es la misma: Hotmart 154,94&nbsp;€ frente a 23,57&nbsp;€ en tu plataforma. Hotmart cobra el 9,9&nbsp;% más 1&nbsp;€ por venta aprobada; por encima de 10.000&nbsp;€ facturados en doce meses baja hasta el 8,4&nbsp;%, y de 100.000&nbsp;€ en adelante hasta el 6,9&nbsp;% hablando con su equipo comercial: aun así, cada venta costaría 72&nbsp;€ más que con tu pasarela. Tu plataforma: 20&nbsp;€/mes de servidor más el 1,5&nbsp;% + 0,25&nbsp;€ con tarjeta española, o el 3,15&nbsp;% + 0,25&nbsp;€ (42,24&nbsp;€) con tarjeta de fuera del Espacio Económico Europeo. Estas cuentas no incluyen la inversión de montaje ni la asesoría fiscal.</p>
+
+  <h2 class="sect">Lo que Hotmart ya te resuelve</h2>
+  <ul class="points">
+    <li><b>Cobra a plazos y como paga cada país.</b> A este precio, muchas alumnas deciden según el fraccionamiento. El checkout de Hotmart ofrece cuotas según el país y métodos locales: efectivo en México y Colombia, transferencia, Mercado Pago. En tu plataforma pones tus cuatro modalidades como quieras, pero financiar con tarjeta a compradoras de fuera de Europa no es igual de fácil.</li>
+    <li><b>Da confianza al pagar 1.500&nbsp;€.</b> Pagar esa cantidad en una página desconocida cuesta. El checkout de Hotmart ya lo conoce mucha gente y ellos atienden las reclamaciones. En tu plataforma esa confianza la pone tu marca, que es buena pero más corta.</li>
+    <li><b>Trae una red de afiliados.</b> Una comisión del 30&nbsp;% sobre 1.333&nbsp;€ son unos 400&nbsp;€ por venta: hay quien se mueve por eso. Esa red no está montada en tu plataforma y no formaba parte del encargo.</li>
+    <li><b>Gestiona impuestos y facturas en varias regiones.</b> En la Unión Europea, Hotmart actúa como responsable del cobro y gestiona el IVA y el documento de venta en productos como el tuyo. Con pasarela propia eso pasa a ser tuyo, y tu caso ya necesita factura con datos fiscales.</li>
+    <li><b>Está listo hoy.</b> Sin montaje y sin mover contenido. Tu escuela actual tarda entre 4 y 13 segundos en cargar y se ha caído por memoria alguna vez; en Hotmart el cobro no vive en esa pieza.</li>
+  </ul>
+
+  <h2 class="sect">Lo que tu plataforma te da</h2>
+  <ul class="points">
+    <li><b>112&nbsp;€ más por cada alumna.</b> Con doce al año son 1.113&nbsp;€ menos de comisión (1.596&nbsp;€ frente a 483&nbsp;€, servidor incluido). Y el porcentaje no sube cuando sube el precio.</li>
+    <li><b>Tus cuatro modalidades tal como las tienes:</b> 1.333&nbsp;€ al contado, 2×777&nbsp;€, 3×518,33&nbsp;€ y 4×388,80&nbsp;€, y las que inventes después. En Hotmart la oferta se adapta a su esquema, no al revés.</li>
+    <li><b>Tu marca y tu dominio.</b> La alumna entra en tu escuela, no en un escaparate compartido con productos de otras personas.</li>
+    <li><b>Un área de alumnas hecha con tu programa:</b> módulos, materiales, sesiones 1:1 y retomar donde lo dejaste. En Hotmart el área es estándar y se adapta a ti con más dificultad.</li>
+    <li><b>Tus datos:</b> quién empezó, quién va por el pago 2 de 4 y quién se quedó en el módulo 3. Lo que necesitas para decidir la próxima cohorte.</li>
+  </ul>
+
+  <h2 class="sect">Lo que tu plataforma te pide a cambio</h2>
+  <ul class="points">
+    <li><b>Una inversión única de montaje.</b> No es una cuota: son las horas de construirla, mover las tres líneas formativas y las alumnas, y probar los cobros con dinero real. Se presupuesta aparte.</li>
+    <li><b>Alguien que la mantenga.</b> Unos 20&nbsp;€/mes de servidor y un equipo detrás: copias, actualizaciones y que esté arriba el día de la cohorte.</li>
+    <li><b>La parte fiscal y la atención de primera línea.</b> Quién factura, qué impuesto se aplica y quién responde a la alumna que no puede entrar. Con Hotmart buena parte viene resuelto; aquí se reparte contigo.</li>
+    <li><b>Mover el contenido curso a curso.</b> Los cursos se re-exportan (texto, vídeo y PDF); no se copia la página. Y quien va por el pago 3 de 4 no se muda de golpe: se decide alumna por alumna.</li>
+  </ul>
+
+  <h2 class="sect">El punto que decide</h2>
+  <ul class="points">
+    <li><b>¿La mayoría paga al contado o a plazos?</b> Si casi todas necesitan fraccionar con tarjeta, el checkout de Hotmart convierte mejor y una venta más al trimestre cubre esos 112&nbsp;€ por alumna.</li>
+    <li><b>¿De dónde vienen las alumnas?</b> Si vienen de tu lista, de tus sesiones y de tu Instagram, Hotmart no las trae. Si esperas que las traiga una red de afiliados, ese escaparate existe allí y aquí no.</li>
+    <li><b>¿Cuántas alumnas al año?</b> Con doce, la comisión suma unos 1.600&nbsp;€ y el montaje se recupera con unas dieciocho alumnas. Con cuatro al año, la cuenta cambia y conviene mirarlo dos veces antes de montar nada.</li>
+  </ul>
+
+  <h2 class="sect">Los tres escenarios</h2>
+  <p class="sect-sub">Ninguno es obligatorio. Están ordenados por urgencia, no por preferencia.</p>
+  <div class="scen">
+    <div class="card">
+      <span class="tag">Escenario A</span>
+      <h4>Empezar ya en Hotmart</h4>
+      <p>Listo hoy, sin mover nada. Pagas 132,97&nbsp;€ por venta: con doce alumnas al año, 1.596&nbsp;€ en comisiones. Tiene sentido si la próxima cohorte no puede esperar, si tus alumnas necesitan plazos en otros países o si quieres probar afiliados.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Escenario B</span>
+      <h4>Tu propia plataforma</h4>
+      <p>Pagas 20,25&nbsp;€ por venta con tarjeta española (42,24&nbsp;€ fuera del EEE) más 240&nbsp;€ al año de servidor. Con doce alumnas: 483&nbsp;€ al año. A cambio asumes el montaje único, el mantenimiento y la parte fiscal. La plataforma todavía no está montada y no tiene fecha cerrada.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Escenario C</span>
+      <h4>Hotmart ahora, mudanza después</h4>
+      <p>Cobras ya sin esperar a la plataforma. Cuando esté montada, mueves los cursos uno a uno y las alumnas según su pago. Pagas la comisión solo durante la transición, no para siempre.</p>
+    </div>
+  </div>
+
+  <div class="box warn">
+    <h4>Lo que todavía no está montado</h4>
+    <p>La plataforma de tu escuela reutiliza el trabajo que ya está en marcha, y por eso va después del primero: montarla dos veces desde cero costaría el doble. <b>No hay fecha atada.</b> Hasta entonces la escuela sigue en la web actual, con los problemas que ya conocemos. Ese es el argumento más honesto para empezar en Hotmart si la próxima cohorte no puede esperar.</p>
+  </div>
+
+  <h2 class="sect">Qué necesitamos de ti para cerrar esto</h2>
+  <p class="key">Dos datos, y la respuesta sale para tu caso y no de una media: <b>cuántas alumnas esperas por cohorte</b> y <b>qué proporción elige pago único frente a plazos</b>. Con eso te decimos si conviene montar ya, esperar a la plataforma o abrir la cohorte en Hotmart y mudarse después.</p>
 
   <footer>
     <span><b>Weaves</b> · getweaves.com</span>
+    <span>Transi Psicología Integral</span>
     <span>Enlace de revisión, no indexado</span>
   </footer>
 </div>
